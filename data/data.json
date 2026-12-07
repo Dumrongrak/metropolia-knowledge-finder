@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "title": "Student Study Support",
+    "category": "Student Services",
+    "content": "Students can seek study guidance and support to plan their studies, manage their learning progress and improve their academic skills.",
+    "source": "Demo document - Student Services"
+  },
+  {
+    "id": 2,
+    "title": "Library Services",
+    "category": "Library",
+    "content": "The library provides access to books, electronic resources, databases and study spaces. Students can search for academic materials and research information.",
+    "source": "Demo document - Library"
+
+  },
+  {
+    "id": 3,
+    "title": "International Student Support",
+    "category": "International Services",
+    "content": "International students may need guidance about studying in Finland, student services, orientation and practical arrangements during their studies.",
+    "source": "Demo document - International Support"
+  },
+  {
+    "id": 4,
+    "title": "Career and Internship Guidance",
+    "category": "Career Services",
+    "content": "Students can explore career opportunities, prepare for employment, develop professional skills and find information about internships.",
+    "source": "Demo document - Career Services"
+  },
+  {
+    "id": 5,
+    "title": "Digital Learning Tools",
+    "category": "Learning Technology",
+    "content": "Digital learning environments help students access course materials, complete assignments, communicate with teachers and participate in online learning.",
+    "source": "Demo document - Learning Technology"
+  }
+]
