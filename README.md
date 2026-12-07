@@ -62,6 +62,8 @@ metropolia-knowledge-finder/
 ├── tests/
 │   └── test_retrieval.py
 ├── screenshots/
+│   └── home.png
+│   └── search_results
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -131,4 +133,8 @@ policies, guidance or institutional information.
 
 ## Screenshots
 
-Screenshots of the application will be added here.
+### Home Page
+![HOME_Page](screenshots/home.png)
+
+## Search Results
+![Search_Results](screenshots/search-results.png)
